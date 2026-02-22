@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Ti</title>
+
+<style>
+body{
+    margin:0;
+    background:black;
+    color:white;
+    font-family:Georgia, serif;
+    overflow:hidden;
+}
+
+/* Poema MUCHO más pequeño */
+.poema{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:75%;
+    max-width:260px;
+    text-align:center;
+    font-size:11px;   /* 🔥 MÁS PEQUEÑO */
+    line-height:1.4;
+}
+
+/* Título más pequeño */
+.poema h2{
+    font-size:13px;
+    margin-bottom:8px;
+    color:#ff66cc;
+}
+
+/* Botón */
+button{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:12px;
+    padding:6px 14px;
+    border:none;
+    border-radius:15px;
+    background:#ff66cc;
+    color:white;
+}
+
+/* Fondo estrellas simple */
+.estrellas{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 1px, transparent 1px);
+    background-size:50px 50px;
+    background-position:0 0, 25px 25px;
+    opacity:0.3;
+}
+</style>
+</head>
+
+<body>
+
+<div class="estrellas"></div>
+
+<div class="poema">
+<h2>✨ Siempre tú ✨</h2>
+<p>
+Entre estrellas te encontré,<br>
+entre sueños te elegí,<br>
+si volviera a nacer,<br>
+volvería a ir hacia ti.<br><br>
+
+Porque mi eternidad,<br>
+no está en el cielo lejano,<br>
+está en tu mirada,<br>
+y en tomar tu mano.
+</p>
+</div>
+
+<button onclick="sonar()">▶ Escuchar</button>
+
+<script>
+function sonar(){
+    var audio = new Audio("musica.mp3");
+    audio.play().catch(function(e){
+        alert("WhatsApp está bloqueando el audio.");
+    });
+}
+</script>
+
+</body>
+</html>
